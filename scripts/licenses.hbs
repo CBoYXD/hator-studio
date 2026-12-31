@@ -1,0 +1,13 @@
+Hator Studio dependency notices
+Generated with cargo-about for the Linux and Windows releases.
+Each notice applies to the crates listed immediately above it.
+
+{{#each licenses}}
+================================================================================
+{{name}} ({{id}})
+{{#each used_by}}
+  {{crate.name}} {{crate.version}}
+{{/each}}
+
+{{{text}}}
+{{/each}}

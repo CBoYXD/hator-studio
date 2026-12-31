@@ -1,0 +1,8 @@
+/target/
+/dist/
+*.log
+*.bak
+.env
+.idea/
+.vscode/
+.DS_Store

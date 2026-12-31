@@ -1,0 +1,42 @@
+{
+  "model": 4,
+  "rate": 1000,
+  "count": 6,
+  "active": 3,
+  "stages": [
+    { "dpi": 400,  "color": [245, 90, 104] },
+    { "dpi": 800,  "color": [83, 213, 152] },
+    { "dpi": 1600, "color": [255, 221, 68] },
+    { "dpi": 2400, "color": [78, 183, 254] },
+    { "dpi": 3200, "color": [162, 126, 250] },
+    { "dpi": 6400, "color": [255, 134, 64] }
+  ],
+  "wheel_on": true,
+  "wheel_mode": 1,
+  "wheel_brightness": 230,
+  "wheel_speed": 2,
+  "light_on": true,
+  "light_mode": 1,
+  "light_color": [255, 221, 68],
+  "light_brightness": 8,
+  "light_speed": 3,
+  "motion_dark": true,
+  "debounce_ms": 4,
+  "sleep": 30,
+  "lod": 1,
+  "motion_sync": true,
+  "angle_snap": false,
+  "ripple": false,
+  "peak_on": false,
+  "peak_time": 5,
+  "sensor_hp": false,
+  "boost": false,
+  "buttons": [
+    { "action": "Left click" },
+    { "action": "Right click" },
+    { "action": "Middle click" },
+    { "action": "Back" },
+    { "action": "Forward" },
+    { "action": "Cycle DPI" }
+  ]
+}

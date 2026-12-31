@@ -1,0 +1,1 @@
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="379a", ATTRS{idProduct}=="3904", ENV{ID_USB_INTERFACE_NUM}=="01", TAG+="uaccess"

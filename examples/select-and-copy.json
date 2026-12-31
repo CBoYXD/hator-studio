@@ -1,0 +1,12 @@
+{
+  "name": "Select and copy",
+  "repeat": 1,
+  "events": [
+    { "key": "Ctrl", "down": true,  "delay_ms": 20 },
+    { "key": "A",    "down": true,  "delay_ms": 30 },
+    { "key": "A",    "down": false, "delay_ms": 80 },
+    { "key": "C",    "down": true,  "delay_ms": 30 },
+    { "key": "C",    "down": false, "delay_ms": 20 },
+    { "key": "Ctrl", "down": false, "delay_ms": 0 }
+  ]
+}

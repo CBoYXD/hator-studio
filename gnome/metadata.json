@@ -1,0 +1,7 @@
+{
+  "name": "Hator Studio",
+  "description": "Unofficial HTM640 battery and DPI indicator using the local hator command.",
+  "uuid": "hator-studio@cboyxd.github.io",
+  "shell-version": ["50", "51"],
+  "version": 1
+}
